@@ -1,0 +1,10 @@
+{
+  "uuid": "screen-dim-timer@adamusso",
+  "name": "Screen Dim Timer",
+  "description": "Quick Settings tile to choose how soon the screen dims when idle.",
+  "shell-version": [
+    "50"
+  ],
+  "url": "https://github.com/ADAMUSSO/screen-dim-timer",
+  "version-name": "1.0"
+}
